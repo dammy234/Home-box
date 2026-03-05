@@ -1,0 +1,38 @@
+# secrets
+.env
+**/.env
+**/*token*
+**/*secret*
+**/*.key
+**/*.pem
+
+# runtime data
+**/data/
+**/logs/
+**/*.log
+**/tmp/
+
+# node
+**/node_modules/
+
+# editor/os
+.vscode/
+.DS_Store
+
+# Home Assistant / Node-RED / Influx secrets
+**/secrets.yaml
+**/.storage/
+**/*.db
+**/*.sqlite
+**/known_devices.yaml
+**/auth
+**/access_token*
+**/token
+**/tokens
+**/id_rsa
+**/id_ed25519
+**/.ssh/
+**/.webui_secret_key
+
+# Compose overrides
+**/docker-compose.override.yml

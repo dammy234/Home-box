@@ -1,0 +1,17 @@
+services:
+  nodered:
+    image: nodered-custom
+    container_name: nodered
+    restart: unless-stopped
+    ports:
+      - "1880:1880"
+    volumes:
+      - /opt/nodered_data:/data
+      - /etc/localtime:/etc/localtime:ro
+      - /etc/timezone:/etc/timezone:ro
+    networks:
+      - iot_net
+
+networks:
+  iot_net:
+    external: true

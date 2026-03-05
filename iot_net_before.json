@@ -1,0 +1,70 @@
+[
+    {
+        "Name": "iot_net",
+        "Id": "6ad0482a5624a553b2738d8e247f4d144c77ca8d16f3cd50db8a54baa26de646",
+        "Created": "2026-01-09T23:50:07.32744821Z",
+        "Scope": "local",
+        "Driver": "bridge",
+        "EnableIPv4": true,
+        "EnableIPv6": false,
+        "IPAM": {
+            "Driver": "default",
+            "Options": {},
+            "Config": [
+                {
+                    "Subnet": "172.18.0.0/16",
+                    "Gateway": "172.18.0.1"
+                }
+            ]
+        },
+        "Internal": false,
+        "Attachable": false,
+        "Ingress": false,
+        "ConfigFrom": {
+            "Network": ""
+        },
+        "ConfigOnly": false,
+        "Options": {},
+        "Labels": {},
+        "Containers": {
+            "08bce03734d72ae1569abd81794d02e06fb3fcace8e414537fb1658cb8ac518c": {
+                "Name": "nodered",
+                "EndpointID": "f19b633ef4624c378c37bef4e7b754b95c972711113504febd58d52010ec2aa6",
+                "MacAddress": "76:bc:ec:e7:a1:e7",
+                "IPv4Address": "172.18.0.4/16",
+                "IPv6Address": ""
+            },
+            "908cfc6a4e283a692d8a1f31ff51af70f6d3221c61d673341a8638c04054ae68": {
+                "Name": "vibe-starter",
+                "EndpointID": "9a84ec747addf94b97106a6a0e1f303e256261e5c8cee7bf11846a577bf24520",
+                "MacAddress": "f6:d4:d2:7c:ed:dc",
+                "IPv4Address": "172.18.0.2/16",
+                "IPv6Address": ""
+            },
+            "91e0664005307954cce95ac08ce4e372f963339f9cadb2f540ac92756333485c": {
+                "Name": "mosquitto",
+                "EndpointID": "3ff19ad9a547876644d1c410accd20cb0f45aee8286087f530740a7c181d903f",
+                "MacAddress": "be:71:0a:89:9c:ea",
+                "IPv4Address": "172.18.0.3/16",
+                "IPv6Address": ""
+            },
+            "c4d5f185d03bafc60c2bb1ec582b634df061b28599329dc09a9f898babacb6b3": {
+                "Name": "influxdb",
+                "EndpointID": "52dd125dc4b90f6eda94bdcca727191cabea56e6880561ae7cff127d2d748244",
+                "MacAddress": "de:b2:73:85:8c:05",
+                "IPv4Address": "172.18.0.5/16",
+                "IPv6Address": ""
+            }
+        },
+        "Status": {
+            "IPAM": {
+                "Subnets": {
+                    "172.18.0.0/16": {
+                        "IPsInUse": 7,
+                        "DynamicIPsAvailable": 65529
+                    }
+                }
+            }
+        }
+    }
+]

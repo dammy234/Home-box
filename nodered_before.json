@@ -1,0 +1,322 @@
+[
+    {
+        "Id": "08bce03734d72ae1569abd81794d02e06fb3fcace8e414537fb1658cb8ac518c",
+        "Created": "2026-02-23T03:45:25.501992229Z",
+        "Path": "./entrypoint.sh",
+        "Args": [],
+        "State": {
+            "Status": "running",
+            "Running": true,
+            "Paused": false,
+            "Restarting": false,
+            "OOMKilled": false,
+            "Dead": false,
+            "Pid": 1993425,
+            "ExitCode": 0,
+            "Error": "",
+            "StartedAt": "2026-03-05T06:08:43.401585983Z",
+            "FinishedAt": "2026-03-05T06:08:33.988676252Z",
+            "Health": {
+                "Status": "healthy",
+                "FailingStreak": 0,
+                "Log": [
+                    {
+                        "Start": "2026-03-05T00:15:06.118503131-07:00",
+                        "End": "2026-03-05T00:15:06.237534292-07:00",
+                        "ExitCode": 0,
+                        "Output": ""
+                    },
+                    {
+                        "Start": "2026-03-05T00:15:36.238135929-07:00",
+                        "End": "2026-03-05T00:15:36.34772662-07:00",
+                        "ExitCode": 0,
+                        "Output": ""
+                    },
+                    {
+                        "Start": "2026-03-05T00:16:06.349174834-07:00",
+                        "End": "2026-03-05T00:16:06.460353881-07:00",
+                        "ExitCode": 0,
+                        "Output": ""
+                    },
+                    {
+                        "Start": "2026-03-05T00:16:36.460852724-07:00",
+                        "End": "2026-03-05T00:16:36.593093041-07:00",
+                        "ExitCode": 0,
+                        "Output": ""
+                    },
+                    {
+                        "Start": "2026-03-05T00:17:06.594447247-07:00",
+                        "End": "2026-03-05T00:17:06.705069828-07:00",
+                        "ExitCode": 0,
+                        "Output": ""
+                    }
+                ]
+            }
+        },
+        "Image": "sha256:3d07251b011a7bf56d6b29bc66db005b119b5bf291a35204dec21bd443d015bc",
+        "ResolvConfPath": "/var/lib/docker/containers/08bce03734d72ae1569abd81794d02e06fb3fcace8e414537fb1658cb8ac518c/resolv.conf",
+        "HostnamePath": "/var/lib/docker/containers/08bce03734d72ae1569abd81794d02e06fb3fcace8e414537fb1658cb8ac518c/hostname",
+        "HostsPath": "/var/lib/docker/containers/08bce03734d72ae1569abd81794d02e06fb3fcace8e414537fb1658cb8ac518c/hosts",
+        "LogPath": "/var/lib/docker/containers/08bce03734d72ae1569abd81794d02e06fb3fcace8e414537fb1658cb8ac518c/08bce03734d72ae1569abd81794d02e06fb3fcace8e414537fb1658cb8ac518c-json.log",
+        "Name": "/nodered",
+        "RestartCount": 0,
+        "Driver": "overlay2",
+        "Platform": "linux",
+        "MountLabel": "",
+        "ProcessLabel": "",
+        "AppArmorProfile": "docker-default",
+        "ExecIDs": null,
+        "HostConfig": {
+            "Binds": [
+                "/opt/nodered_data:/data",
+                "/etc/localtime:/etc/localtime:ro",
+                "/etc/timezone:/etc/timezone:ro"
+            ],
+            "ContainerIDFile": "",
+            "LogConfig": {
+                "Type": "json-file",
+                "Config": {}
+            },
+            "NetworkMode": "iot_net",
+            "PortBindings": {
+                "1880/tcp": [
+                    {
+                        "HostIp": "",
+                        "HostPort": "1880"
+                    }
+                ]
+            },
+            "RestartPolicy": {
+                "Name": "unless-stopped",
+                "MaximumRetryCount": 0
+            },
+            "AutoRemove": false,
+            "VolumeDriver": "",
+            "VolumesFrom": null,
+            "ConsoleSize": [
+                115,
+                132
+            ],
+            "CapAdd": null,
+            "CapDrop": null,
+            "CgroupnsMode": "private",
+            "Dns": [],
+            "DnsOptions": [],
+            "DnsSearch": [],
+            "ExtraHosts": null,
+            "GroupAdd": null,
+            "IpcMode": "private",
+            "Cgroup": "",
+            "Links": null,
+            "OomScoreAdj": 0,
+            "PidMode": "",
+            "Privileged": false,
+            "PublishAllPorts": false,
+            "ReadonlyRootfs": false,
+            "SecurityOpt": null,
+            "UTSMode": "",
+            "UsernsMode": "",
+            "ShmSize": 1073741824,
+            "Runtime": "runc",
+            "Isolation": "",
+            "CpuShares": 0,
+            "Memory": 0,
+            "NanoCpus": 0,
+            "CgroupParent": "",
+            "BlkioWeight": 0,
+            "BlkioWeightDevice": [],
+            "BlkioDeviceReadBps": [],
+            "BlkioDeviceWriteBps": [],
+            "BlkioDeviceReadIOps": [],
+            "BlkioDeviceWriteIOps": [],
+            "CpuPeriod": 0,
+            "CpuQuota": 0,
+            "CpuRealtimePeriod": 0,
+            "CpuRealtimeRuntime": 0,
+            "CpusetCpus": "",
+            "CpusetMems": "",
+            "Devices": [],
+            "DeviceCgroupRules": null,
+            "DeviceRequests": null,
+            "MemoryReservation": 0,
+            "MemorySwap": 0,
+            "MemorySwappiness": null,
+            "OomKillDisable": null,
+            "PidsLimit": null,
+            "Ulimits": [],
+            "CpuCount": 0,
+            "CpuPercent": 0,
+            "IOMaximumIOps": 0,
+            "IOMaximumBandwidth": 0,
+            "MaskedPaths": [
+                "/proc/asound",
+                "/proc/acpi",
+                "/proc/interrupts",
+                "/proc/kcore",
+                "/proc/keys",
+                "/proc/latency_stats",
+                "/proc/timer_list",
+                "/proc/timer_stats",
+                "/proc/sched_debug",
+                "/proc/scsi",
+                "/sys/firmware",
+                "/sys/devices/virtual/powercap",
+                "/sys/devices/system/cpu/cpu0/thermal_throttle",
+                "/sys/devices/system/cpu/cpu1/thermal_throttle",
+                "/sys/devices/system/cpu/cpu2/thermal_throttle",
+                "/sys/devices/system/cpu/cpu3/thermal_throttle"
+            ],
+            "ReadonlyPaths": [
+                "/proc/bus",
+                "/proc/fs",
+                "/proc/irq",
+                "/proc/sys",
+                "/proc/sysrq-trigger"
+            ]
+        },
+        "GraphDriver": {
+            "Data": {
+                "ID": "08bce03734d72ae1569abd81794d02e06fb3fcace8e414537fb1658cb8ac518c",
+                "LowerDir": "/var/lib/docker/overlay2/6ed718f22fe3e765e654403df44520273fdb46472624c124efa1b4245f8c9729-init/diff:/var/lib/docker/overlay2/71fc75d022a5ac134a188b50f4abfd4fe2f0300515c9519aaf3012a5b146c501/diff:/var/lib/docker/overlay2/660667db01b092d3224f9fdec3344a94f21751c022c96f958bf663ba49403318/diff:/var/lib/docker/overlay2/703a90a50b8199bbabe5b863592254536c9fc9d79073d95a2ad1cc7fee9e99db/diff:/var/lib/docker/overlay2/3c913c72d9a4be4472843b12f2e3e3fc159a26f348854ada68cfa16c1004acf3/diff:/var/lib/docker/overlay2/f38de658196e70317fe634ed06c07634ba608f97eb86b8032d47ee2451cf3934/diff:/var/lib/docker/overlay2/bbb95ef59eb569ec741c1886e4daf6713eb91e60fc832702f8f0e60ec83fbf00/diff:/var/lib/docker/overlay2/9daa28a3525f783db8ec62677197a662d03111311bd6c237bb03b03abb925b30/diff:/var/lib/docker/overlay2/fa8d43320dacd60f61a8b54278b13b01b0365b74cda964cdee7a56f872258009/diff:/var/lib/docker/overlay2/84549be07dcb29a46ca618bfdc6fce8ab43a1b90b9be4a342dd4bc3c360907fe/diff:/var/lib/docker/overlay2/6117d438aecfc933652282b44fd1ca61712ad8f21aec88a4f8753af317754b6b/diff:/var/lib/docker/overlay2/90c64ca028afb151d7c2d83f71dbe7d4df0bd039f2ab95e1130c05db761c0136/diff:/var/lib/docker/overlay2/17a7053c425da43fd68bb0efb678b654d1a3714febe162cb68e9a7a288430036/diff:/var/lib/docker/overlay2/b07a329a9cf1f3f4bef283bec94eb39277258fdf5cbeb282582fc7877192c88c/diff:/var/lib/docker/overlay2/97f0fa34d0b40c276184e27a9e3d83544fd281f59ba507bdc37431a6f68fa998/diff:/var/lib/docker/overlay2/7423a0bf79eb6352f37c6aa9a3fee90d0c581b2c6ba0187e58d53210f5078cf2/diff:/var/lib/docker/overlay2/464774a73c48b7389c37dab3b9ef7806082d2a158ce189a9611428b1494e6009/diff:/var/lib/docker/overlay2/30672595bf7d1c97489a7f9bc8a34e32643ad757da551d297386f48a6b641cc9/diff:/var/lib/docker/overlay2/0a8e60ae5f95d143835e0e2273eb119d02c7d38f9b9b011f57984cfd58e8380f/diff",
+                "MergedDir": "/var/lib/docker/overlay2/6ed718f22fe3e765e654403df44520273fdb46472624c124efa1b4245f8c9729/merged",
+                "UpperDir": "/var/lib/docker/overlay2/6ed718f22fe3e765e654403df44520273fdb46472624c124efa1b4245f8c9729/diff",
+                "WorkDir": "/var/lib/docker/overlay2/6ed718f22fe3e765e654403df44520273fdb46472624c124efa1b4245f8c9729/work"
+            },
+            "Name": "overlay2"
+        },
+        "Mounts": [
+            {
+                "Type": "bind",
+                "Source": "/etc/localtime",
+                "Destination": "/etc/localtime",
+                "Mode": "ro",
+                "RW": false,
+                "Propagation": "rprivate"
+            },
+            {
+                "Type": "bind",
+                "Source": "/etc/timezone",
+                "Destination": "/etc/timezone",
+                "Mode": "ro",
+                "RW": false,
+                "Propagation": "rprivate"
+            },
+            {
+                "Type": "bind",
+                "Source": "/opt/nodered_data",
+                "Destination": "/data",
+                "Mode": "",
+                "RW": true,
+                "Propagation": "rprivate"
+            }
+        ],
+        "Config": {
+            "Hostname": "08bce03734d7",
+            "Domainname": "",
+            "User": "node-red",
+            "AttachStdin": false,
+            "AttachStdout": false,
+            "AttachStderr": false,
+            "ExposedPorts": {
+                "1880/tcp": {}
+            },
+            "Tty": false,
+            "OpenStdin": false,
+            "StdinOnce": false,
+            "Env": [
+                "TZ=America/Edmonton",
+                "PUPPETEER_SKIP_DOWNLOAD=1",
+                "PUPPETEER_EXECUTABLE_PATH=/usr/bin/chromium",
+                "PATH=/usr/src/node-red/node_modules/.bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin",
+                "NODE_VERSION=20.19.6",
+                "YARN_VERSION=1.22.22",
+                "NODE_RED_VERSION=v4.1.3",
+                "NODE_PATH=/usr/src/node-red/node_modules:/data/node_modules",
+                "FLOWS=flows.json"
+            ],
+            "Cmd": null,
+            "Healthcheck": {
+                "Test": [
+                    "CMD-SHELL",
+                    "node /healthcheck.js"
+                ]
+            },
+            "Image": "nodered-custom",
+            "Volumes": null,
+            "WorkingDir": "/usr/src/node-red",
+            "Entrypoint": [
+                "./entrypoint.sh"
+            ],
+            "Labels": {
+                "authors": "Dave Conway-Jones, Nick O'Leary, James Thomas, Raymond Mouthaan",
+                "org.label-schema.arch": "",
+                "org.label-schema.build-date": "2026-01-07T16:45:44Z",
+                "org.label-schema.description": "Low-code programming for event-driven applications.",
+                "org.label-schema.docker.dockerfile": ".docker/Dockerfile.alpine",
+                "org.label-schema.license": "Apache-2.0",
+                "org.label-schema.name": "Node-RED",
+                "org.label-schema.url": "https://nodered.org",
+                "org.label-schema.vcs-ref": "",
+                "org.label-schema.vcs-type": "Git",
+                "org.label-schema.vcs-url": "https://github.com/node-red/node-red-docker",
+                "org.label-schema.version": "4.1.3",
+                "org.opencontainers.image.source": "https://github.com/node-red/node-red-docker"
+            }
+        },
+        "NetworkSettings": {
+            "SandboxID": "580e9aa10d3ac6339f33832a80654acbe89df3303b120c39baab4ec5e86217c2",
+            "SandboxKey": "/var/run/docker/netns/580e9aa10d3a",
+            "Ports": {
+                "1880/tcp": [
+                    {
+                        "HostIp": "0.0.0.0",
+                        "HostPort": "1880"
+                    },
+                    {
+                        "HostIp": "::",
+                        "HostPort": "1880"
+                    }
+                ]
+            },
+            "Networks": {
+                "bridge": {
+                    "IPAMConfig": {},
+                    "Links": null,
+                    "Aliases": [],
+                    "DriverOpts": {},
+                    "GwPriority": 0,
+                    "NetworkID": "935ae2e5b4cbca3ec62cb4ce08565de97a883d22afa0a2bdd40bf3631b8372a4",
+                    "EndpointID": "9e2013f7f99c5b75101ba34d488497a5211f2ffa6efd5b9d7de35417f4b79850",
+                    "Gateway": "172.17.0.1",
+                    "IPAddress": "172.17.0.5",
+                    "MacAddress": "f6:a5:93:69:73:1f",
+                    "IPPrefixLen": 16,
+                    "IPv6Gateway": "",
+                    "GlobalIPv6Address": "",
+                    "GlobalIPv6PrefixLen": 0,
+                    "DNSNames": null
+                },
+                "iot_net": {
+                    "IPAMConfig": null,
+                    "Links": null,
+                    "Aliases": null,
+                    "DriverOpts": null,
+                    "GwPriority": 0,
+                    "NetworkID": "6ad0482a5624a553b2738d8e247f4d144c77ca8d16f3cd50db8a54baa26de646",
+                    "EndpointID": "f19b633ef4624c378c37bef4e7b754b95c972711113504febd58d52010ec2aa6",
+                    "Gateway": "172.18.0.1",
+                    "IPAddress": "172.18.0.4",
+                    "MacAddress": "76:bc:ec:e7:a1:e7",
+                    "IPPrefixLen": 16,
+                    "IPv6Gateway": "",
+                    "GlobalIPv6Address": "",
+                    "GlobalIPv6PrefixLen": 0,
+                    "DNSNames": [
+                        "nodered",
+                        "08bce03734d7"
+                    ]
+                }
+            }
+        }
+    }
+]

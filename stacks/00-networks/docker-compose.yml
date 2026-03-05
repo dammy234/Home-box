@@ -1,0 +1,8 @@
+version: "3.8"
+
+services: {}
+
+networks:
+  iot_net:
+    name: iot_net
+    driver: bridge

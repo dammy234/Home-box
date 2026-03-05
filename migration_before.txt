@@ -1,0 +1,10 @@
+NAMES           IMAGE                                          STATUS                    PORTS
+vibe-starter    vibe-starter:latest                            Up 22 minutes             0.0.0.0:3005->3000/tcp, [::]:3005->3000/tcp
+nodered         nodered-custom                                 Up 22 minutes (healthy)   0.0.0.0:1880->1880/tcp, [::]:1880->1880/tcp
+open-webui      ghcr.io/open-webui/open-webui:main             Up 22 minutes (healthy)   0.0.0.0:3000->8080/tcp, [::]:3000->8080/tcp
+ollama          ollama/ollama                                  Up 22 minutes             0.0.0.0:11434->11434/tcp, [::]:11434->11434/tcp
+esphome         esphome/esphome                                Up 22 minutes (healthy)   0.0.0.0:6052->6052/tcp, [::]:6052->6052/tcp
+mosquitto       eclipse-mosquitto:2                            Up 22 minutes             0.0.0.0:1883->1883/tcp, [::]:1883->1883/tcp
+influxdb        influxdb:2                                     Up 21 minutes             0.0.0.0:8086->8086/tcp, [::]:8086->8086/tcp
+homeassistant   ghcr.io/home-assistant/home-assistant:stable   Up 22 minutes             
+portainer       portainer/portainer-ce:latest                  Up 21 minutes             0.0.0.0:9000->9000/tcp, [::]:9000->9000/tcp, 8000/tcp, 0.0.0.0:9443->9443/tcp, [::]:9443->9443/tcp

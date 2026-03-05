@@ -1,0 +1,25 @@
+services:
+  influxdb:
+    image: influxdb:2
+    container_name: influxdb
+    restart: unless-stopped
+    ports:
+      - "8086:8086"
+    networks:
+      - iot_net
+    volumes:
+      - influxdb2_config:/etc/influxdb2
+      - influxdb2_data:/var/lib/influxdb2
+
+volumes:
+  influxdb2_config:
+    external: true
+    name: influxdb2_config
+  influxdb2_data:
+    external: true
+    name: influxdb2_data
+
+networks:
+  iot_net:
+    external: true
+    name: iot_net

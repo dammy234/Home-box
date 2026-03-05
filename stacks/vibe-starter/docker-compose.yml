@@ -1,0 +1,14 @@
+version: "3.8"
+services:
+  vibe-starter:
+    image: vibe-starter:latest
+    container_name: vibe-starter
+    restart: unless-stopped
+    ports:
+      - "3005:3000"
+    networks:
+      - iot_net
+
+networks:
+  iot_net:
+    external: true

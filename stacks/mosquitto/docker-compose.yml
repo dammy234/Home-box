@@ -1,0 +1,25 @@
+services:
+  mosquitto:
+    image: eclipse-mosquitto:2
+    container_name: mosquitto
+    restart: unless-stopped
+    ports:
+      - "1883:1883"
+    networks:
+      - iot_net
+    volumes:
+      - /srv/mosquitto/config/mosquitto.conf:/mosquitto/config/mosquitto.conf:ro
+      - mosquitto_data:/mosquitto/data
+      - mosquitto_log:/mosquitto/log
+
+volumes:
+  mosquitto_data:
+    external: true
+    name: mosquitto_data
+  mosquitto_log:
+    name: mosquitto_log
+
+networks:
+  iot_net:
+    external: true
+    name: iot_net
